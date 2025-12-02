@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Text shadow, Box-shadow and Text indent</title>
+
+</head>
+<style>
+    * {
+        text-align: center;
+        font-family: monospace;
+
+    }
+
+    #text {
+        text-shadow: 2px 2px 1px rgb(77, 178, 182);
+
+    }
+
+    #box {
+        box-shadow: 9px 9px 5px rgb(40, 111, 110);
+
+    }
+
+    #indent {
+        text-indent: 50% //16px or -3em;
+
+    }
+</style>
+
+<body>
+    <h1 id="text">Shadows</h1>
+    <h1 id="box" style="width: 200px; height: 50px; border: 2px solid rgb(57, 108, 143); margin: auto;">Box Shadow</h1>
+    <div>
+        <p>this is eg. of text indent</p>
+        <p id="indent">this is eg. of text indent</p>
+    </div>
+</body>
+
+</html>
